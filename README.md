@@ -6,7 +6,7 @@ A courier system for Karachi, written in C++17 with a browser dashboard. It book
 
 ## Data structures and algorithms
 
-We wrote these ourselves, using `std::vector` only as a growable array.
+The project has its own version of each of these instead of the ready-made ones in the C++ library. `std::vector` is used only as a growable array.
 
 | Structure or algorithm | Where RAFTAAR uses it | Time |
 |---|---|---|
