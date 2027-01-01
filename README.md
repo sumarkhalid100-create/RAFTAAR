@@ -66,4 +66,6 @@ python integration_test.py    # 65 server checks
 
 Supervised by Sir Syed Hassan Ali (DSA Theory) and Miss Afifa Farooq (DSA Lab).
 
-AI tools helped write parts of the C++ code and this README.
+## Use of AI tools
+
+ChatGPT helped write first versions of parts of `dsa.hpp` and `engine.hpp`, and explained the code and concepts to us. Claude added comments to the code and wrote this README.
