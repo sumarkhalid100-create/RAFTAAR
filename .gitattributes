@@ -1,0 +1,2 @@
+# Leave the dashboard page out of the language stats, so the repo shows as C++.
+index.html linguist-detectable=false
