@@ -1,0 +1,6 @@
+raftaar_pro
+*.exe
+*.data
+*.tmp
+__pycache__/
+build/
